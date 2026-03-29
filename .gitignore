@@ -1,0 +1,49 @@
+# Environment
+.env
+*.session
+*.session-journal
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Channel data and models
+channels/*/
+!channels/.gitkeep
+
+# Reports
+reports/*.html
+reports/*.pdf
+!reports/.gitkeep
+
+# Training data (user provides their own)
+training_data/*.csv
+!training_data/.gitkeep
+
+# State files
+monitors_state.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
